@@ -1,0 +1,12 @@
+## Data Description
+- Folders **1–4**: Raw 16-channel data under **noise-free** conditions (4 different noise-free scenarios).
+- Folders **5–16**: Raw 16-channel data with **noise interference** (12 different noisy scenarios).
+
+All files in these folders are original measurement data without preprocessing.
+
+## Code Description
+The `code/` directory stores all source scripts required for signal processing, including data reading, preprocessing, beamforming, result visualization and evaluation.
+
+## Notes
+1. Please check the file format and sampling parameters in the code before running.
+2. If you use this dataset or code in your work, please cite our paper.
