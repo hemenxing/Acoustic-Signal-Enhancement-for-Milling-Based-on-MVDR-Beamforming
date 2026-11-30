@@ -1,0 +1,2 @@
+# Acoustic-Signal-Enhancement-for-Milling-Based-on-MVDR-Beamforming
+This repository provides the original multi-channel acoustic data set used in the paper "Enhancement of Milling Sound Signals in Noisy Processing Environments Based on MVDR Beamforming" and the Python processing code. It was completed with a 16-uniform circular MEMS microphone array, 12 processing conditions, and the MVDR beamforming algorithm.
